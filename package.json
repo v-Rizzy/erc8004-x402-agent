@@ -1,0 +1,48 @@
+{
+    "name": "erc8004-agent",
+    "version": "1.0.0",
+    "description": "ERC-8004 Trustless Agent with x402 Payment Integration",
+    "main": "dist/index.js",
+    "scripts": {
+        "dev": "ts-node-dev --respawn src/index.ts",
+        "build": "tsc",
+        "start": "node dist/index.js",
+        "test": "vitest",
+        "lint": "eslint src --ext .ts"
+    },
+    "keywords": [
+        "erc-8004",
+        "x402",
+        "ai-agents",
+        "ethereum",
+        "micropayments"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "@x402/core": "2.2.0",
+        "@x402/evm": "2.2.0",
+        "@x402/express": "2.2.0",
+        "@x402/fetch": "2.2.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.5",
+        "express": "^4.19.2",
+        "openai": "^4.56.0",
+        "viem": "^2.9.0"
+    },
+    "devDependencies": {
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "@types/node": "^20.10.0",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.6.3",
+        "vitest": "^1.0.0"
+    },
+    "pnpm": {
+        "onlyBuiltDependencies": [
+            "bufferutil",
+            "esbuild",
+            "utf-8-validate"
+        ]
+    }
+}
